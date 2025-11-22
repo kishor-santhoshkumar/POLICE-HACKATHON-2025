@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "generated_at": "2024-01-15T10:30:00Z",
+  "relays": [
+    {
+      "fingerprint": "A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0",
+      "nickname": "TorRelay001",
+      "or_addresses": ["185.220.101.1:9001"],
+      "flags": ["Guard", "Fast", "Stable", "Valid"],
+      "bandwidth": 10485760,
+      "country": "DE",
+      "uptime": 2592000,
+      "first_seen": "2023-06-01T00:00:00Z",
+      "last_seen": "2024-01-15T10:00:00Z"
+    },
+    {
+      "fingerprint": "B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1",
+      "nickname": "ExitNode42",
+      "or_addresses": ["198.96.155.3:443"],
+      "flags": ["Exit", "Fast", "Valid", "Stable"],
+      "bandwidth": 20971520,
+      "country": "US",
+      "uptime": 1296000,
+      "first_seen": "2023-09-15T00:00:00Z",
+      "last_seen": "2024-01-15T10:00:00Z"
+    },
+    {
+      "fingerprint": "C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2",
+      "nickname": "MiddleRelay99",
+      "or_addresses": ["51.15.43.232:9001"],
+      "flags": ["Fast", "Valid", "Stable"],
+      "bandwidth": 15728640,
+      "country": "FR",
+      "uptime": 3888000,
+      "first_seen": "2023-03-01T00:00:00Z",
+      "last_seen": "2024-01-15T10:00:00Z"
+    },
+    {
+      "fingerprint": "D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3",
+      "nickname": "GuardNode007",
+      "or_addresses": ["176.10.99.200:9001"],
+      "flags": ["Guard", "Fast", "Stable", "Valid", "HSDir"],
+      "bandwidth": 31457280,
+      "country": "NL",
+      "uptime": 5184000,
+      "first_seen": "2022-12-01T00:00:00Z",
+      "last_seen": "2024-01-15T10:00:00Z"
+    },
+    {
+      "fingerprint": "E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4",
+      "nickname": "ExitGateway88",
+      "or_addresses": ["192.42.116.16:9001"],
+      "flags": ["Exit", "Fast", "Valid"],
+      "bandwidth": 8388608,
+      "country": "CH",
+      "uptime": 864000,
+      "first_seen": "2023-11-01T00:00:00Z",
+      "last_seen": "2024-01-15T10:00:00Z"
+    }
+  ]
+}

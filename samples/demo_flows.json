@@ -1,0 +1,108 @@
+{
+  "flows": [
+    {
+      "src_ip": "192.168.1.100",
+      "dst_ip": "176.10.99.200",
+      "src_port": 54321,
+      "dst_port": 9001,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:30:00Z",
+      "last_seen": "2024-01-15T14:35:00Z",
+      "packet_count": 1250,
+      "byte_count": 1048576,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": null
+    },
+    {
+      "src_ip": "51.15.43.232",
+      "dst_ip": "198.96.155.3",
+      "src_port": 9001,
+      "dst_port": 443,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:30:30Z",
+      "last_seen": "2024-01-15T14:35:30Z",
+      "packet_count": 1100,
+      "byte_count": 917504,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": null
+    },
+    {
+      "src_ip": "198.96.155.3",
+      "dst_ip": "93.184.216.34",
+      "src_port": 443,
+      "dst_port": 443,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:30:45Z",
+      "last_seen": "2024-01-15T14:35:45Z",
+      "packet_count": 980,
+      "byte_count": 819200,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": "771,49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,0-23-65281-10-11-35-16-5-13-18-51-45-43-27-21,29-23-24-25,0"
+    },
+    {
+      "src_ip": "192.168.1.105",
+      "dst_ip": "185.220.101.1",
+      "src_port": 49876,
+      "dst_port": 9001,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:32:00Z",
+      "last_seen": "2024-01-15T14:37:00Z",
+      "packet_count": 890,
+      "byte_count": 745472,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": null
+    },
+    {
+      "src_ip": "51.15.43.232",
+      "dst_ip": "192.42.116.16",
+      "src_port": 9001,
+      "dst_port": 9001,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:32:30Z",
+      "last_seen": "2024-01-15T14:37:30Z",
+      "packet_count": 820,
+      "byte_count": 688128,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": null
+    },
+    {
+      "src_ip": "192.42.116.16",
+      "dst_ip": "151.101.1.140",
+      "src_port": 9001,
+      "dst_port": 443,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:32:45Z",
+      "last_seen": "2024-01-15T14:37:45Z",
+      "packet_count": 780,
+      "byte_count": 655360,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": "771,49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,0-23-65281-10-11-35-16-5-13-18-51-45-43-27-21,29-23-24-25,0"
+    },
+    {
+      "src_ip": "10.0.0.50",
+      "dst_ip": "176.10.99.200",
+      "src_port": 55123,
+      "dst_port": 9001,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:30:05Z",
+      "last_seen": "2024-01-15T14:35:05Z",
+      "packet_count": 1180,
+      "byte_count": 985600,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": null
+    },
+    {
+      "src_ip": "10.0.0.75",
+      "dst_ip": "185.220.101.1",
+      "src_port": 56789,
+      "dst_port": 9001,
+      "protocol": "TCP",
+      "first_seen": "2024-01-15T14:32:05Z",
+      "last_seen": "2024-01-15T14:37:05Z",
+      "packet_count": 920,
+      "byte_count": 768000,
+      "tcp_flags": "SA",
+      "ja3_fingerprint": null
+    }
+  ]
+}

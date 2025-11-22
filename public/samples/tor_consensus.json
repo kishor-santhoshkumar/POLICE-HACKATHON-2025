@@ -1,0 +1,114 @@
+[
+  {
+    "id": "entry-1",
+    "nickname": "GuardianAlpha",
+    "fingerprint": "A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0",
+    "type": "entry",
+    "bandwidth": 95,
+    "flags": ["Guard", "Fast", "Running", "Stable", "Valid"],
+    "address": "198.51.100.1",
+    "or_port": 9001,
+    "dir_port": 9030
+  },
+  {
+    "id": "entry-2",
+    "nickname": "GuardianBeta",
+    "fingerprint": "B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1",
+    "type": "entry",
+    "bandwidth": 88,
+    "flags": ["Guard", "Fast", "Running", "Valid"],
+    "address": "198.51.100.2",
+    "or_port": 9001,
+    "dir_port": 9030
+  },
+  {
+    "id": "middle-1",
+    "nickname": "RelayDelta",
+    "fingerprint": "C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2",
+    "type": "middle",
+    "bandwidth": 82,
+    "flags": ["Fast", "Running", "Stable", "Valid"],
+    "address": "203.0.113.10",
+    "or_port": 9001,
+    "dir_port": 0
+  },
+  {
+    "id": "middle-2",
+    "nickname": "RelayEpsilon",
+    "fingerprint": "D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3",
+    "type": "middle",
+    "bandwidth": 75,
+    "flags": ["Fast", "Running", "Valid"],
+    "address": "203.0.113.11",
+    "or_port": 9001,
+    "dir_port": 0
+  },
+  {
+    "id": "middle-3",
+    "nickname": "RelayZeta",
+    "fingerprint": "E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4",
+    "type": "middle",
+    "bandwidth": 71,
+    "flags": ["Running", "Stable", "Valid"],
+    "address": "203.0.113.12",
+    "or_port": 9001,
+    "dir_port": 0
+  },
+  {
+    "id": "middle-4",
+    "nickname": "RelayTheta",
+    "fingerprint": "F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5",
+    "type": "middle",
+    "bandwidth": 65,
+    "flags": ["Running", "Valid"],
+    "address": "203.0.113.13",
+    "or_port": 9001,
+    "dir_port": 0
+  },
+  {
+    "id": "exit-1",
+    "nickname": "ExitGamma",
+    "fingerprint": "G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6",
+    "type": "exit",
+    "bandwidth": 90,
+    "flags": ["Exit", "Fast", "Running", "Stable", "Valid"],
+    "address": "192.0.2.50",
+    "or_port": 9001,
+    "dir_port": 9030,
+    "exit_policy": ["accept *:80", "accept *:443", "reject *:*"]
+  },
+  {
+    "id": "exit-2",
+    "nickname": "ExitOmega",
+    "fingerprint": "H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6A7",
+    "type": "exit",
+    "bandwidth": 78,
+    "flags": ["Exit", "Fast", "Running", "Valid"],
+    "address": "192.0.2.51",
+    "or_port": 9001,
+    "dir_port": 9030,
+    "exit_policy": ["accept *:80", "accept *:443", "reject *:*"]
+  },
+  {
+    "id": "middle-5",
+    "nickname": "RelayKappa",
+    "fingerprint": "I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6A7B8",
+    "type": "middle",
+    "bandwidth": 58,
+    "flags": ["Running", "Valid"],
+    "address": "203.0.113.14",
+    "or_port": 9001,
+    "dir_port": 0
+  },
+  {
+    "id": "entry-3",
+    "nickname": "GuardianSigma",
+    "fingerprint": "J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6A7B8C9",
+    "type": "entry",
+    "bandwidth": 92,
+    "flags": ["Guard", "Fast", "Running", "Stable", "Valid"],
+    "address": "198.51.100.3",
+    "or_port": 9001,
+    "dir_port": 9030
+  }
+]
